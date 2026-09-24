@@ -1,5 +1,8 @@
 # GARL Receipt — live demo
 
+> [!IMPORTANT]
+> **Archived on 24 September 2026.** GARL is no longer maintained and the receipt workflow in this demo is disabled. Main repository: [Garl-Protocol/garl](https://github.com/Garl-Protocol/garl).
+
 This repository is a live demonstration of
 [**GARL Receipt**](https://github.com/marketplace/actions/garl-receipt), the
 GitHub Action that signs every AI-authored commit with a cryptographic
